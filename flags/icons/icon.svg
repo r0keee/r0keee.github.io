@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#3a9bff"/>
+      <stop offset="1" stop-color="#0a5ae0"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#eef4ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- pole -->
+  <rect x="282" y="230" width="44" height="580" rx="22" fill="#ffffff"/>
+  <!-- waving flag -->
+  <path d="M326 262
+           C 420 214, 520 214, 610 258
+           S 760 312, 790 270
+           L 790 556
+           C 760 598, 700 590, 610 546
+           S 420 498, 326 546 Z" fill="url(#cloth)"/>
+  <!-- stripe -->
+  <path d="M326 356
+           C 420 310, 520 310, 610 354
+           S 760 408, 790 366
+           L 790 460
+           C 760 502, 700 494, 610 450
+           S 420 402, 326 450 Z" fill="#ff9f0a"/>
+</svg>
